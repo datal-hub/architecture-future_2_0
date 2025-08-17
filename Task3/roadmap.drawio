@@ -1,0 +1,234 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.16 Chrome/132.0.6834.196 Electron/34.2.0 Safari/537.36" version="26.0.16">
+  <diagram name="Страница — 1" id="Vd0Dejsu3GzveQ_teBGz">
+    <mxGraphModel dx="1866" dy="1171" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-41" value="" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="720" y="460" width="1120" height="608" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-42" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-41">
+          <mxGeometry width="1120" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-67" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-42">
+          <mxGeometry width="224" height="122" as="geometry">
+            <mxRectangle width="224" height="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-43" value="Q1" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-42">
+          <mxGeometry x="224" width="224" height="122" as="geometry">
+            <mxRectangle width="224" height="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-44" value="Q2" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-42">
+          <mxGeometry x="448" width="224" height="122" as="geometry">
+            <mxRectangle width="224" height="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-45" value="Q3" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-42">
+          <mxGeometry x="672" width="224" height="122" as="geometry">
+            <mxRectangle width="224" height="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-54" value="Q4" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-42">
+          <mxGeometry x="896" width="224" height="122" as="geometry">
+            <mxRectangle width="224" height="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-50" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-41">
+          <mxGeometry y="122" width="1120" height="121" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-69" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Медклиники&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;(1 BE + 1 Data-engineer + 1 Data-analyst)&lt;/span&gt;" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-50">
+          <mxGeometry width="224" height="121" as="geometry">
+            <mxRectangle width="224" height="121" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-51" value="" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-50">
+          <mxGeometry x="224" width="224" height="121" as="geometry">
+            <mxRectangle width="224" height="121" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-52" value="" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-50">
+          <mxGeometry x="448" width="224" height="121" as="geometry">
+            <mxRectangle width="224" height="121" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-53" value="" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-50">
+          <mxGeometry x="672" width="224" height="121" as="geometry">
+            <mxRectangle width="224" height="121" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-56" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-50">
+          <mxGeometry x="896" width="224" height="121" as="geometry">
+            <mxRectangle width="224" height="121" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-57" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-41">
+          <mxGeometry y="243" width="1120" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-70" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;ИИ&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;(1 BE + 1 Data-engineer)&lt;/span&gt;" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-57">
+          <mxGeometry width="224" height="122" as="geometry">
+            <mxRectangle width="224" height="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-58" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-57">
+          <mxGeometry x="224" width="224" height="122" as="geometry">
+            <mxRectangle width="224" height="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-59" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-57">
+          <mxGeometry x="448" width="224" height="122" as="geometry">
+            <mxRectangle width="224" height="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-60" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-57">
+          <mxGeometry x="672" width="224" height="122" as="geometry">
+            <mxRectangle width="224" height="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-61" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-57">
+          <mxGeometry x="896" width="224" height="122" as="geometry">
+            <mxRectangle width="224" height="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-62" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-41">
+          <mxGeometry y="365" width="1120" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-71" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Финтех&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;(1 BE + 1 Data-engineer + 1 Data-analyst)&lt;/span&gt;" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-62">
+          <mxGeometry width="224" height="122" as="geometry">
+            <mxRectangle width="224" height="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-63" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-62">
+          <mxGeometry x="224" width="224" height="122" as="geometry">
+            <mxRectangle width="224" height="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-64" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-62">
+          <mxGeometry x="448" width="224" height="122" as="geometry">
+            <mxRectangle width="224" height="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-65" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-62">
+          <mxGeometry x="672" width="224" height="122" as="geometry">
+            <mxRectangle width="224" height="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-66" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-62">
+          <mxGeometry x="896" width="224" height="122" as="geometry">
+            <mxRectangle width="224" height="122" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-72" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-41">
+          <mxGeometry y="487" width="1120" height="121" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-73" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Платформа (3 BE + 3 DevOps)&lt;/font&gt;" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-72">
+          <mxGeometry width="224" height="121" as="geometry">
+            <mxRectangle width="224" height="121" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-74" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-72">
+          <mxGeometry x="224" width="224" height="121" as="geometry">
+            <mxRectangle width="224" height="121" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-75" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-72">
+          <mxGeometry x="448" width="224" height="121" as="geometry">
+            <mxRectangle width="224" height="121" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-76" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-72">
+          <mxGeometry x="672" width="224" height="121" as="geometry">
+            <mxRectangle width="224" height="121" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-77" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" vertex="1" parent="3fSuNyOY1BWfP_Bxh7PQ-72">
+          <mxGeometry x="896" width="224" height="121" as="geometry">
+            <mxRectangle width="224" height="121" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-85" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;font style=&quot;font-size: 5px; line-height: 40%;&quot;&gt;Подготовка ADR по MsSQL 2022 и переводу на него &lt;br&gt;&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 5px; line-height: 40%;&quot;&gt;хранилища мед.данных&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="950" y="585" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-88" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;font style=&quot;font-size: 5px; line-height: 40%;&quot;&gt;Разработка прототипа по переводу&lt;br&gt;&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 5px; line-height: 40%;&quot;&gt;хранилища мед.данных на MsSQL 2022&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="610" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-89" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 5px; line-height: 40%;&quot;&gt;Полный перевод хранилища мед.данных на MsSQL 2022&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1170" y="630" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-90" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;font style=&quot;font-size: 5px; line-height: 40%;&quot;&gt;Подготовка ADR-ов по новым технологиям для аналитического хранилища (vertica, data hub и пр.)&lt;br&gt;&lt;/font&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="950" y="1010" width="210" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-99" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;font style=&quot;font-size: 5px; line-height: 40%;&quot;&gt;Сборка прототипа системы с разграничением доступа к данным в DWH (datahub + keycloak)&lt;br&gt;&lt;/font&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1065" y="950" width="95" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-100" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;font style=&quot;font-size: 5px; line-height: 40%;&quot;&gt;Введение разграничения доступа в DWH&lt;/font&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1175" y="950" width="85" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-101" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;span style=&quot;font-size: 5px;&quot;&gt;Разработка сервисов для хранения ПД&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1260" y="1010" width="130" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-103" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;span style=&quot;font-size: 5px;&quot;&gt;Миграция персональных данных клиентов клиник в сервисы ПД&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1400" y="585" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-104" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;span style=&quot;font-size: 5px;&quot;&gt;Миграция персональных данных клиентов банка в сервисы ПД&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1400" y="830" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-105" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;span style=&quot;font-size: 5px;&quot;&gt;Сборка MVP по переводу DWH c MsSQL 2008 на MinIO + Vertica + Airflow&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1400" y="950" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-106" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;span style=&quot;font-size: 5px;&quot;&gt;Миграция бизнес логики из DWH на SQL Server в Airflow&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1510" y="635" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-108" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;span style=&quot;font-size: 5px;&quot;&gt;Миграция бизнес логики из DWH на SQL Server в Airflow&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1510" y="880" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-110" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;span style=&quot;font-size: 5px;&quot;&gt;Завершение перехода DWH c MsSQL 2008 на MinIO + Vertica + Airflow&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1510" y="1000" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-111" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;span style=&quot;font-size: 5px;&quot;&gt;Сборка MVP по переходу с Apache Camel на Kafka&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1620" y="950" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-112" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;span style=&quot;font-size: 5px;&quot;&gt;Миграция бизнес логики из DWH на SQL Server в Airflow&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1510" y="770" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-113" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;span style=&quot;font-size: 5px;&quot;&gt;Переход на kafka&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1730" y="1000" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-114" value="&lt;span style=&quot;font-size: 5px;&quot;&gt;Перевод сервисов на kafka&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1780" y="635" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-116" value="&lt;span style=&quot;font-size: 5px;&quot;&gt;Перевод сервисов на kafka&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1780" y="770" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-117" value="&lt;span style=&quot;font-size: 5px;&quot;&gt;Перевод сервисов на kafka&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1780" y="880" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-118" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;span style=&quot;font-size: 5px;&quot;&gt;Продуктовый бэклог&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="950" y="710" width="550" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-119" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;span style=&quot;font-size: 5px;&quot;&gt;Продуктовый бэклог&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="950" y="830" width="430" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-120" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;span style=&quot;font-size: 5px;&quot;&gt;Продуктовый бэклог&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="950" y="660" width="440" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-121" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;span style=&quot;font-size: 5px;&quot;&gt;Продуктовый бэклог&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="1620" y="590" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-122" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;span style=&quot;font-size: 5px;&quot;&gt;Продуктовый бэклог&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="1620" y="710" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-123" value="&lt;div style=&quot;line-height: 40%;&quot;&gt;&lt;span style=&quot;font-size: 5px;&quot;&gt;Продуктовый бэклог&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="1620" y="830" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-124" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;Роадмап&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1210.5" y="380" width="139" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3fSuNyOY1BWfP_Bxh7PQ-125" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;Аргументация этапов&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ol&gt;&lt;li style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;font style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;line-height: 2px;&quot;&gt;Перевод мед.данных из DWH на&amp;nbsp;&lt;/font&gt;&lt;/font&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;MsSQL 2008 -&amp;gt; в отдельный сторадж на&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;MsSQL 2022 (ADR + прототип + внедрение) - &lt;i&gt;эти этапы необходимы, чтобы отделить медицинские данные от основного массива аналитических данных и снизить угрозы безопасности&lt;/i&gt;.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;&quot;&gt;Разработка сервисов для хранения ПД +&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Миграция персональных данных клиентов клиник в сервисы ПД - &lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;i&gt;выносим ПД и чувствительные данные из DWH, чтобы исключить несанкционнированный доступ и обеспечиваем доступ таких данных для аналитики только через обфускацию.&lt;/i&gt;&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Перевод dwh и бизнес логики с&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;MsSQL 2008 на MinIO + Vertica + Airflow (ADR + MVP + внедрение совместными силами платформенной команды и продуктовых команд) - &lt;i&gt;решаем проблему с устаревшей инфраструктурой для DWH и медленными аналитическими запросами.&lt;/i&gt;&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Введение разграничения доступа в DWH&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(datahub + keycloak) (ADR + прототип + внедрение) - &lt;i&gt;снижаем угрозы безопасности и возможный несанкционированный доступ аналитика из одной компании к данным другой компании.&lt;/i&gt;&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Переход&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;с Apache Camel на Kafka (разработка платформенного решение + перевод продуктовых сервисов) - &lt;i&gt;расшиваем узкое место в виде шины на Apache Camel для того, чтобы открыть возможность для подключения новых бизнесов к нашей инфраструктуре аналитки.&lt;/i&gt;&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;/ol&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;&lt;i&gt;&lt;br&gt;&lt;/i&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;За скоупом текущего роадмапа&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;- перевод UI клиента для клиник c power builder на .NET Framework&lt;/span&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1910" y="360" width="522" height="420" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
